@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BUY NOW</title>
+
+       <link rel="icon" type="icon" href="iconprime-removebg-preview.png">
+
+      <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <style>
+      
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+}
+
+/* Navbar Style *//* Logo */
+.logo  {
+  font-size: 24px;
+  font-weight: bold;
+  color: #f8fbf8;
+
+}
+ img{
+   
+  margin: 5px;
+  width: 65px;
+}
+
+
+
+/* Navbar Style */
+.navbar {
+  background: linear-gradient(90deg, #ff1414 0%, #000 100%);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 28px 48px;
+  border-radius: 18px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.15);
+  flex-wrap: wrap;
+  transition: box-shadow 0.3s;
+}
+
+.navbar:hover {
+  box-shadow: 0 8px 32px rgba(255, 4, 4, 0.25);
+}
+
+
+
+/* Navigation Links */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+  align-items: center;
+}
+
+.nav-links li {
+  position: relative;
+}
+
+.nav-links li a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 20px;
+  padding: 8px 18px;
+  border-radius: 12px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  box-shadow: 0 2px 8px rgba(44,62,80,0.08);
+  background: none;
+  border: none;
+  box-shadow: none;
+  transition: 
+    color 0.4s cubic-bezier(0.4,0,0.2,1);
+}
+
+.nav-links li a:hover,
+.nav-links li a:focus {
+  color: #ff6f91;
+  box-shadow: none;
+  outline: none;
+  text-decoration: none;
+}
+
+.nav-links li a {
+  position: relative;
+  z-index: 1;
+}
+
+.nav-links li a::after {
+  content: '';
+  display: block;
+  height: 3px;
+  width: 0;
+  border-radius: 2px;
+  transition: width 0.4s cubic-bezier(0.4,0,0.2,1), background 0.4s cubic-bezier(0.4,0,0.2,1);
+  position: absolute;
+  left: 18px;
+  bottom: -6px;
+  transform: none;
+  transform-origin: left;
+  z-index: 0;
+}
+
+.nav-links li a:hover::after,
+.nav-links li a:focus::after {
+  width: calc(100% - 36px);
+  background: linear-gradient(90deg, #ff1414 0%, #ff6f91 100%);
+}
+
+
+/* Hamburger Icon */
+.menu-toggle {
+  display: none;
+}
+
+.hamburger {
+  display: none;
+  font-size: 28px;
+  color: white;
+  cursor: pointer;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .hamburger {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    margin-top: 20px;
+    gap: 20px;
+  }
+
+  .menu-toggle:checked ~ .nav-links {
+    display: flex;
+  }
+}
+/* team */
+  .team-section {
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    .team-section h2 {
+      font-size: 32px;
+      margin-bottom: 40px;
+    }
+
+    .team-members {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 40px;
+    }
+
+    .member {
+      background-color: white;
+      border-radius: 10px;
+      padding: 20px;
+      width: 200px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    .member img {
+      width: 150px;
+      height: 200px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    .member h3 {
+      margin: 10px 0 5px;
+      font-size: 20px;
+    }
+
+    .member p {
+      margin: 0;
+      color: #555;
+      font-size: 14px;
+    }
+
+
+/* ///// */
+.content {
+  padding: 80px;
+  margin: 50PX;
+  flex-wrap: wrap;
+
+}
+.content img {
+  width: 100%;
+  height: 60px;
+}
+
+ .container {
+  padding: 80px;
+  margin: 50PX;
+}
+.container img {
+  width: 100%;
+  height: 60px;
+}
+h2 {
+  color: red;
+  font-size: 24px;
+  margin-bottom: 20px;
+  background-color: black;
+  padding: 10px;
+  border-radius: 5px;
+  text-align: center;
+}
+.card-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch;
+  gap: 32px;
+  padding: 32px 10px;
+}
+
+.comic-card {
+  background: linear-gradient(135deg, #fff 80%, #ffeaea 100%);
+  border-radius: 18px;
+  box-shadow: 0 8px 24px rgba(255, 4, 4, 0.10), 0 2px 8px rgba(0,0,0,0.08);
+  padding: 24px 18px;
+  width: 260px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: box-shadow 0.3s, transform 0.3s;
+  border: 1px solid #ff1414;
+}
+
+.comic-card img {
+  width: 100%;
+  height: 100%;
+  border-radius: 12px;
+  margin-bottom: 16px;
+}
+
+.comic-card h3 {
+  font-size: 22px;
+  color: #ff1414;
+  margin-bottom: 8px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.comic-card p {
+  font-size: 15px;
+  color: #444;
+  margin-bottom: 12px;
+  text-align: center;
+  min-height: 40px;
+}
+
+.comic-card .btn {
+  margin-top: auto;
+}
+
+
+.btn {
+  margin-top: 12px;
+  padding: 10px 16px;
+  border: 1px solid red;
+  background-color: transparent;
+  color: red;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* Card hover effect */
+.comic-card:hover,
+.comic-card:has(.btn:hover) {
+  box-shadow: 0 8px 24px rgba(255, 4, 4, 0.18);
+  background: #ffeaea;
+  transform: translateY(-4px) scale(1.03);
+}
+
+/* Button hover effect */
+.btn:hover {
+  background-color: red;
+  color: white;
+  border-color: red;
+}
+
+.footer {
+  background-color: #000;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+.footer p {
+  margin: 5px 0;
+  font-size: 14px;
+}
+
+.social-icons a {
+  color: #fff;
+  margin: 0 8px;
+  text-decoration: none;
+}
+
+.social-icons a:hover {
+  text-decoration: underline;
+}
+    </style>
+</head>
+<body>
+
+  <header class="header">
+      <nav class="navbar">
+       <a href="index.html">
+
+      <div class="logo"><img src="lgog.png" alt=""></div>
+    </a>
+
+
+    <!-- Hamburger Toggle -->
+    <input type="checkbox" id="menu-toggle" class="menu-toggle" />
+    <label for="menu-toggle" class="hamburger">&#9776;</label>
+
+    <!-- Navigation Links -->
+    <ul class="nav-links">
+      <li><a href="home.html"><i class="fa-solid fa-wine-bottle" ></i> Prime</a></li>
+      <li><a href="onePrime.html"><i class="fa-solid fa-cart-shopping" ></i>  Buy One</a></li>
+      <li><a href="contect.html"><i class="fa-solid fa-phone-volume" ></i> Contact</a></li>
+      <li><a href="navbar.html"><i class="fa-solid fa-circle-user" ></i> Team</a></li>
+    </ul>
+  </nav>
+  </header>
+
+  <section class="content">
+  <h2>Limited Offer</h2>
+    <div class="card-grid">
+
+      <!-- Example Comic Card -->
+      <div class="comic-card">
+        <img src="14pg.png" alt="1">
+        <h3>Prime</h3>
+        <p><strong>Color:</strong> Red</p>
+        <p><strong>Rating:</strong> 10/10</p>
+        <p><strong>Price:</strong> 19.99$</p>
+        <a href="buyone.html"> <button class="btn">Add to card</button></a>
+      </div>
+
+      <!-- Duplicate this block for each comic -->
+      <div class="comic-card">
+        <img src="prime4.webp" alt="2">
+        <h3>Prime</h3>
+        <p><strong>Color:</strong> gold</p>
+        <p><strong>Rating:</strong> 9.8/10</p>
+        <p><strong>Price:</strong> 39.99$</p>
+        <a href="formbuy2.html"> <button class="btn">Add to card</button></a>
+      </div>
+
+        <div class="comic-card">
+        <img src="prime5.avif" alt="3">
+        <h3>Prime</h3>
+        <p><strong>color:</strong> zoombie</p>
+        <p><strong>Rating:</strong> 9.8/10</p>
+        <p><strong>Price:</strong> 49.99$</p>
+        <a href="formbuy3.html"> <button class="btn">Add to card</button></a>
+      </div>
+       
+       <div class="comic-card">
+        <img src="8pg.webp" alt="4">
+        <h3>Prime</h3>
+        <p><strong>Color:</strong> Green</p>
+        <p><strong>Rating:</strong> 9.8/10</p>
+        <p><strong>Price:</strong> 39.99$</p>
+        <a href="formbuy4.html"> <button class="btn">Add to card</button></a>
+      </div>
+
+        <div class="comic-card">
+        <img src="0081011612441.webp" alt="5">
+        <h3>Prime</h3>
+        <p><strong>Color:</strong> BlackPink</p>
+        <p><strong>Rating:</strong> 9.8/10</p>
+        <p><strong>Price:</strong> 39.99$</p>
+        <a href="form5.html"> <button class="btn">Add to card</button></a>
+      </div>
+       
+       <div class="comic-card">
+        <img src="11pg.webp" alt="6">
+        <h3>Prime</h3>
+        <p><strong>Color:</strong> Al Ewing</p>
+        <p><strong>Rating:</strong> 9.8/10</p>
+        <p><strong>Price:</strong> 59.99$</p>
+        <a href="formbuy.html"> <button class="btn">Add to card</button></a>
+      <!-- Add more comic-card divs as needed -->
+       
+    </div>
+    <div class="comic-card">
+        <img src="14pg.png" alt="7">
+        <h3>Prime</h3>
+        <p><strong>Color:</strong> Black</p>
+        <p><strong>Rating:</strong> 9.8/10</p>
+        <p><strong>Price:</strong> 99.99$</p>
+        <a href="form8.html"> <button class="btn">Add to card</button></a>
+      </div>
+      <div class="comic-card">
+        <img src="bluefreezeuk.png" alt="8">
+        <h3>Prime</h3>
+        <p><strong>Color:</strong> sky</p>
+        <p><strong>Rating:</strong> 9.8/10</p>
+        <p><strong>Price:</strong> 29.99$</p>
+        <a href="form8.html"> <button class="btn">Add to card</button></a>
+      </div>
+         <div class="comic-card">
+        <img src="14pg.png" alt="9">
+        <h3>Prime</h3>
+        <p><strong>Color:</strong> Red</p>
+        <p><strong>Rating:</strong> 10/10</p>
+        <p><strong>Price:</strong> 19.99$</p>
+        <a href="form8.html"> <button class="btn">Add to card</button></a>
+      </div>
+       <div class="comic-card">
+        <img src="prime4.webp" alt="10">
+        <h3>Prime</h3>
+        <p><strong>Color:</strong> gold</p>
+        <p><strong>Rating:</strong> 9.8/10</p>
+        <p><strong>Price:</strong> 39.99$</p>
+        <a href="form8.html"> <button class="btn">Add to card</button></a>
+      </div>
+
+
+        
+  </section>
+  
+ 
+  <footer class="footer" id="Contact">
+    <p>2025 WELCOMEN TO PRIME STORE, MADE BY <strong>Chea Dane</strong>.</p>
+    <p>© 2025 ComicBook. All rights reserved. | Terms of Use | Privacy Policy</p>
+    <div class="social-icons">
+      <a href="#">Facebook</a> |
+      <a href="#">Instagram</a> |
+      <a href="#">YouTube</a> |
+      <a href="#">TikTok</a>
+    </div>
+  </footer>
+
+</body>
+</html>
